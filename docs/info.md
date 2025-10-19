@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-input a,b,c,d,e,f,g,h
+input a,b,c,d,e,f,g,h then has an AND for input 0 and 1 to get output 1, NOT for the output1 /input 2, and XOR for the input 3, 4 for ouput 2,an not for input 5 for output 5, an input 6, 7 into an OR to get output 4 and 7 and for output 6 it is an OR of input 6 OR 7 and input 7 again!
 
 ## How to test
 
