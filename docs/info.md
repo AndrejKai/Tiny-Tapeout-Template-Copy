@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+input a,b,c,d,e,f,g,h
 
 ## How to test
 
-Explain how to use your project
+change the inputs: a,b,c,d,e,f,g,h from 0 to 1 or vice versa
 
 ## External hardware
 
